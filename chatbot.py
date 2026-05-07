@@ -1,4 +1,4 @@
-def cbatbot()
+def chatbot()
   print("welcome how can i help ?)
   print("type'exit'ig you want to end chat")
 
@@ -10,4 +10,6 @@ def cbatbot()
       print("tell me your name ")
     elif "branch" in user:
       print("branch name")
+
+chatbot()
       
